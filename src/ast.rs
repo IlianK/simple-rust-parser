@@ -47,7 +47,6 @@ impl Exp {
             },
 
             Exp::Plus { e1, e2, b } => {
-                //println!("b: {}", b);
                 if b { //if true Mult has been visited
                     let s = format!("( {} + {} )", e1.pretty(), e2.pretty());
                     s.to_string()

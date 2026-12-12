@@ -35,12 +35,12 @@ impl Tokenizer {
         if self.s.len() <= self.pos {
             return Token::EOS;
         }
-        let my_vec: Vec<char> = self.s.chars().collect(); //Rust doesn't allow String indexing // self verbraucht
+        let my_vec: Vec<char> = self.s.chars().collect(); //Rust doesn't allow String indexing
 
         loop {
             match my_vec[self.pos] {
                 '0' => {
-                    self.pos += 1; //self.pos = self.pos + 1
+                    self.pos += 1;
                     return Token::ZERO
                 },
                 '1' => {
